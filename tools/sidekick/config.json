@@ -8,6 +8,15 @@
       "author": "Adobe",
       "license": "Apache License 2.0",
       "url": "https://www.aem.live/developer/tutorial"
-  }
+  },    
+  {
+      "id": "Block-Library",
+      "name": "Block-Library",
+      "description": "Block-Library",
+      "version": "1.0.0",
+      "author": "Adobe",
+      "environment": ["edit"],
+      "url": "/tools/sidekick/library.html"
+   }
   ]
 }
